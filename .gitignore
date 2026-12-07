@@ -1,0 +1,8 @@
+c/ucb_trie
+c/tests
+__pycache__/
+*.pyc
+cpp/ucb_trie
+cpp/tests
+*.o
+.DS_Store
